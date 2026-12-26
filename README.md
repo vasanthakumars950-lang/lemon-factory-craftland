@@ -38,6 +38,7 @@ A Free Fire Craftland game concept: build and manage a lemon-juice business, col
 
 - `docs/GAME_DESIGN.md` — consolidated confirmed design.
 - `docs/CRAFTLAND_IMPLEMENTATION.md` — platform constraints and implementation plan.
+- `docs/CRAFTLAND_BUILD_BLUEPRINT.md` — practical multi-fruit factory layout, machine chain, economy, HUD, tasks, and staged Craftland build checklist.
 
 ## Important
 
