@@ -43,7 +43,7 @@ function makeProceduralLemon(size=1,details=true){
    uvs.push(u*2,v);
   }
  }
- for(let i=0;i<rings;i++)for(let j=0;j<sides;j++){const a=i*(sides+1)+j,b=a+sides+1;indices.push(a,b,a+1,b,b+1,a+1)}
+ for(let i=0;i<rings;i++)for(let j=0;j<sides;j++){const a=i*(sides+1)+j,b=a+sides+1;indices.push(a,a+1,b,b,a+1,b+1)}
  const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));geometry.setIndex(indices);geometry.computeVertexNormals();
  const group=new THREE.Group(),fruit=new THREE.Mesh(geometry,peelMaterial);fruit.castShadow=true;fruit.receiveShadow=true;group.add(fruit);
  if(details){const stem=new THREE.Mesh(new THREE.CylinderGeometry(size*.035,size*.055,size*.18,6),stemMaterial);stem.position.y=size*1.27;group.add(stem);
